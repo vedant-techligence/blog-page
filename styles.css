@@ -161,3 +161,22 @@ button:focus {
   margin-top: 2rem;
   background: #eaeaea;
 }
+
+.contact-page {
+  grid-column: span 2;
+  max-width: 40rem;
+  margin: 0 auto;
+}
+
+textarea {
+  padding: 0.625rem;
+  border: 0.0625rem solid var(--border);
+  border-radius: 0.375rem;
+  font: inherit;
+  resize: vertical;
+}
+
+textarea:focus {
+  outline: none;
+  border-color: var(--primary);
+}
